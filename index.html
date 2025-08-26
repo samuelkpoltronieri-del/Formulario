@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-brx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FallFit🏋️‍♀️</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>FallFit🦅</h1>
+        <p>Preencha os dados abaixo para se cadastrar na nossa academia e aproveitar todos os nossos benefícios.</p>
+        <form>
+            <div class="input-group">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+
+                <label for="telefone"> Telefone </label>
+                <input type="text" id="telefone" placeholder="Seu Telefone, ex.(19)99999999" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+
+                <label for="nascimento">Data de Nascimento</label>
+                <input type="date" id="nascimento" name="nascimento" required>
+
+                <label for="plano">Plano de Academia</label>
+                <select id="plano" name="plano" required>
+                    <option value="" disabled selected>Selecione um plano</option>
+                    <option value="mensal">Mensal</option>
+                    <option value="trimestral">Trimestral</option>
+                    <option value="anual">Anual</option>
+                </select>
+            </div>
+            <div class="radio-group">
+                <label>Sexo:</label>
+                <label><input type="radio" name="sexo" value="masculino" required> Masculino</label>
+                <label><input type="radio" name="sexo" value="feminino"> Feminino</label>
+                <label><input type="radio" name="sexo" value="outro"> Outro</label>
+            </div>
+            <div class="input-group">
+                <label for="restrição">Restrição</label>
+                <select id="restrição" name="restrição" required>
+                    <option value="" disabled selected>Selecione uma Restrição</option>
+                    <option value="problema">Problema Cardiaco</option>
+                    <option value="alimentar">Restrição Alimentar</option>
+                    <option value="respiratorio">Problema Respiratorio</option>
+                    <option value="outro"> Outro</option>
+                </select>
+            </div>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="termos" required> Concordo com os <a href="#">Termos de Uso</a> da
+                    Academia</label>
+            </div>
+            <div class="input-group">
+                <label for="objetivo">Objetivo na academia</label>
+                <textarea id="objetivo" name="objetivo" placeholder="Quais são seus objetivos dentro da nossa academia."
+                    required></textarea>
+            </div>
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+</body>
+</html>
